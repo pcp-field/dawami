@@ -1,126 +1,9 @@
 {
-  "updatedAt": "2026-12-31T09:32:56.577Z",
+  "updatedAt": "2027-01-01T09:53:40.718Z",
   "source": "Google Calendar - Holidays in Oman",
   "country": "OM",
   "note": "التواريخ الهجرية تبقى خاضعة للإعلان الرسمي في سلطنة عمان",
   "years": {
-    "2025": [
-      {
-        "date": "2025-01-01",
-        "name": "New Year",
-        "localName": ""
-      },
-      {
-        "date": "2025-01-12",
-        "name": "Sultan’s Accession Day",
-        "localName": ""
-      },
-      {
-        "date": "2025-01-27",
-        "name": "Isra and Mi'raj",
-        "localName": ""
-      },
-      {
-        "date": "2025-01-30",
-        "name": "Isra and Mi'raj Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-03-01",
-        "name": "Ramadan Start",
-        "localName": ""
-      },
-      {
-        "date": "2025-03-29",
-        "name": "Eid al-Fitr Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-03-30",
-        "name": "Eid al-Fitr Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-03-31",
-        "name": "Eid al-Fitr",
-        "localName": ""
-      },
-      {
-        "date": "2025-04-01",
-        "name": "Eid al-Fitr Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-04-02",
-        "name": "Eid al-Fitr Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-04-03",
-        "name": "Eid al-Fitr Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-06",
-        "name": "Eid al-Adha",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-07",
-        "name": "Eid al-Adha Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-08",
-        "name": "Eid al-Adha Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-09",
-        "name": "Eid al-Adha Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-26",
-        "name": "Muharram Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-06-27",
-        "name": "Muharram",
-        "localName": ""
-      },
-      {
-        "date": "2025-09-05",
-        "name": "The Prophet's Birthday",
-        "localName": ""
-      },
-      {
-        "date": "2025-09-07",
-        "name": "The Prophet's Birthday Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-11-20",
-        "name": "National Day",
-        "localName": ""
-      },
-      {
-        "date": "2025-11-21",
-        "name": "National Day Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-11-26",
-        "name": "National Day Holiday",
-        "localName": ""
-      },
-      {
-        "date": "2025-11-27",
-        "name": "National Day Holiday",
-        "localName": ""
-      }
-    ],
     "2026": [
       {
         "date": "2026-01-01",
@@ -373,6 +256,83 @@
       },
       {
         "date": "2028-12-14",
+        "name": "Isra and Mi'raj (tentative)",
+        "localName": ""
+      }
+    ],
+    "2029": [
+      {
+        "date": "2029-01-01",
+        "name": "New Year",
+        "localName": ""
+      },
+      {
+        "date": "2029-01-16",
+        "name": "Ramadan Start (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-02-15",
+        "name": "Eid al-Fitr (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-02-16",
+        "name": "Eid al-Fitr Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-02-17",
+        "name": "Eid al-Fitr Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-02-18",
+        "name": "Eid al-Fitr Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-04-24",
+        "name": "Eid al-Adha (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-04-25",
+        "name": "Eid al-Adha Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-04-26",
+        "name": "Eid al-Adha Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-04-27",
+        "name": "Eid al-Adha Holiday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-05-15",
+        "name": "Muharram (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-07-24",
+        "name": "The Prophet's Birthday (tentative)",
+        "localName": ""
+      },
+      {
+        "date": "2029-11-20",
+        "name": "National Day",
+        "localName": ""
+      },
+      {
+        "date": "2029-11-21",
+        "name": "National Day Holiday",
+        "localName": ""
+      },
+      {
+        "date": "2029-12-04",
         "name": "Isra and Mi'raj (tentative)",
         "localName": ""
       }
